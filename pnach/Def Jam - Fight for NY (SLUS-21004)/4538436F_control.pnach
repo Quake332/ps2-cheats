@@ -1,0 +1,10 @@
+gametitle=Def Jam: Fight for NY (SLUS-21004)
+
+[Control: all CPU]
+author=Quake332, with AI assistance
+description=All fighters are CPU (watch AI vs AI).
+comment=All fighters are CPU (watch AI vs AI).
+patch=1,EE,004bbd38,word,00000001
+patch=1,EE,004bbd3c,word,00000001
+patch=1,EE,004bbd40,word,00000001
+patch=1,EE,004bbd44,word,00000001
