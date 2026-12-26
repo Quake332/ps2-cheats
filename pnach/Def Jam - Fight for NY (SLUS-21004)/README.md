@@ -8,6 +8,7 @@ PCSX2 cheats for the NTSC-U version, game CRC `4538436F`.
 | `4538436F_dupmenu.pnach` | Allows all players to pick the same character. |
 | `4538436F_hero.pnach` | Adds a new empty character slot, allowing you to play as Hero. |
 | `4538436F_maxstats.pnach` | Maxes out all fighters' stats. |
+| `4538436F_randommoves.pnach` | Gives every slot a random moveset, rolled on the fighter select screen and again on every rematch. |
 
 ## How to use
 
